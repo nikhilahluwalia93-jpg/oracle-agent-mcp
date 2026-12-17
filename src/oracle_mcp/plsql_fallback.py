@@ -20,7 +20,6 @@ def extract_select_queries(plsql_source: str) -> list[str]:
     queries = []
     for match in pattern.finditer(plsql_source):
         stmt = " ".join(match.group(1).split())
-        # Strip PL/SQL INTO clause for cleaner agent inspection
         stmt_no_into = re.sub(
             r"\bINTO\b\s+[^\s,]+(?:\s*,\s*[^\s,]+)*\s+(?=FROM\b)",
             " ",

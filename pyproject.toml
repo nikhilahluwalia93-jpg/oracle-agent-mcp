@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oracle-agent-mcp"
-version = "0.1.0"
-description = "Safe FastMCP server for connecting AI agents (Devin, GitHub Copilot) to Oracle Database with read-only guardrails, PL/SQL privilege fallback, and mock data generation."
+version = "0.2.0"
+description = "Safe FastMCP server connecting AI agents (Devin, GitHub Copilot) to Oracle Database 12c+ with read-only guardrails, PL/SQL privilege fallback, mock data generation, query analysis, and testing utilities."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

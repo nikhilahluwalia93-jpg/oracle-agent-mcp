@@ -7,7 +7,7 @@ from .guardrails import validate_read_only_sql
 
 
 class OracleClient:
-    """Manages an oracledb connection pool with read-only execution helpers."""
+    """Manages an oracledb connection pool with read-only execution helpers (Oracle 12c+)."""
 
     def __init__(self, settings: Settings) -> None:
         self.settings = settings
